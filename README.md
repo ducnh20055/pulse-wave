@@ -14,7 +14,8 @@ PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất l�
 
 | Âm nhạc đỉnh cao trong tầm tay bạn | Khám phá mọi thể loại âm nhạc thịnh hành | Bộ sưu tập âm nhạc nghe lại mọi lúc | Đắm chìm không gian âm nhạc chất lượng cao | Hát theo lời nhạc chuẩn từng giai điệu |
 | :---: | :---: | :---: | :---: | :---: |
-| ![Âm nhạc đỉnh cao trong tầm tay bạn](./screenshots/01-home.png) | ![Khám phá mọi thể loại âm nhạc thịnh hành](./screenshots/02-search-genres.png) | ![Bộ sưu tập âm nhạc nghe lại mọi lúc](./screenshots/03-favorites.png) | ![Đắm chìm không gian âm nhạc chất lượng cao](./screenshots/04-hifi-player.png) | ![Hát theo lời nhạc chuẩn từng giai điệu](./screenshots/05-lyrics.png) |
+| ![Âm nhạc đỉnh cao trong tầm tay bạn]<img width="756" height="1344" alt="image" src="https://github.com/user-attachments/assets/0a261aa9-5642-45d5-ab8f-3152c8c1b21d" />
+ | ![Khám phá mọi thể loại âm nhạc thịnh hành](./screenshots/02-search-genres.png) | ![Bộ sưu tập âm nhạc nghe lại mọi lúc](./screenshots/03-favorites.png) | ![Đắm chìm không gian âm nhạc chất lượng cao](./screenshots/04-hifi-player.png) | ![Hát theo lời nhạc chuẩn từng giai điệu](./screenshots/05-lyrics.png) |
 
 ---
 
