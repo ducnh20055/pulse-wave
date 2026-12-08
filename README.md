@@ -10,13 +10,14 @@ PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất l�
 
 ---
 
-## Giao diện Ứng dụng (UI Gallery)
-
-| Âm nhạc đỉnh cao trong tầm tay bạn | Khám phá mọi thể loại âm nhạc thịnh hành | Bộ sưu tập âm nhạc nghe lại mọi lúc | Đắm chìm không gian âm nhạc chất lượng cao | Hát theo lời nhạc chuẩn từng giai điệu |
-| :---: | :---: | :---: | :---: | :---: |
-| ![Âm nhạc đỉnh cao trong tầm tay bạn]<img width="756" height="1344" alt="image" src="https://github.com/user-attachments/assets/0a261aa9-5642-45d5-ab8f-3152c8c1b21d" />
- | ![Khám phá mọi thể loại âm nhạc thịnh hành](./screenshots/02-search-genres.png) | ![Bộ sưu tập âm nhạc nghe lại mọi lúc](./screenshots/03-favorites.png) | ![Đắm chìm không gian âm nhạc chất lượng cao](./screenshots/04-hifi-player.png) | ![Hát theo lời nhạc chuẩn từng giai điệu](./screenshots/05-lyrics.png) |
-
+## Giao Diện
+<p align="center">
+  <img width="18%" alt="Màn hình chính" src="https://github.com/user-attachments/assets/e061c9c4-4ec8-4c1b-9e3b-9c07250d9d4e" />
+  <img width="18%" alt="Tìm kiếm" src="https://github.com/user-attachments/assets/f6d281ad-2cf1-4296-ae64-02efc7c9f63d" />
+  <img width="18%" alt="Thư viện" src="https://github.com/user-attachments/assets/ba0ac128-d5ca-48b4-ba18-e147616c1a3d" />
+  <img width="18%" alt="Phát nhạc" src="https://github.com/user-attachments/assets/89516b13-1513-4852-a2f9-d557cc301cdd" />
+  <img width="18%" alt="Lời bài hát" src="https://github.com/user-attachments/assets/aff4f4a4-d0f2-4727-9394-223803a1e28a" />
+</p>
 ---
 
 ## Các tính năng chính
