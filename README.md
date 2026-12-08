@@ -18,6 +18,7 @@ PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất l�
   <img width="18%" alt="Phát nhạc" src="https://github.com/user-attachments/assets/89516b13-1513-4852-a2f9-d557cc301cdd" />
   <img width="18%" alt="Lời bài hát" src="https://github.com/user-attachments/assets/aff4f4a4-d0f2-4727-9394-223803a1e28a" />
 </p>
+
 ---
 
 ## Các tính năng chính
