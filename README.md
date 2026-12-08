@@ -1,5 +1,10 @@
 # PulseWave - Android Music Player & Streaming Application
 
+[![Platform](https://img.shields.io/badge/Platform-Android-10B981?style=flat-square)](https://developer.android.com)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.1.10-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material3-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Backend](https://img.shields.io/badge/FastAPI-Python-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+
 ## Overview
 PulseWave is a high-fidelity Android music streaming and playback application built with modern architecture. It combines a dark glass-morphism Jetpack Compose user interface, Media3 ExoPlayer audio engine, real-time synced lyrics integration, and a Python FastAPI backend.
 
@@ -21,7 +26,7 @@ PulseWave is a high-fidelity Android music streaming and playback application bu
    git clone https://github.com/ducnh20055/pulse-wave.git
    ```
 2. Open the project in Android Studio.
-3. SyncGradle and run the application.
+3. Sync Gradle and run the application.
 4. Start the backend server located in the `backend/` directory.
 
 ## License
