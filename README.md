@@ -12,28 +12,9 @@ PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất l�
 
 ## Giao diện Ứng dụng (UI Gallery)
 
-<div style="display: flex; flex-direction: row; overflow-x: auto; gap: 16px; padding-bottom: 16px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;">
-  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
-    <p><b>Âm nhạc đỉnh cao trong tầm tay bạn</b></p>
-    <img src="./screenshots/01-home.png" width="240" style="border-radius: 16px;" alt="Âm nhạc đỉnh cao trong tầm tay bạn" />
-  </div>
-  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
-    <p><b>Khám phá mọi thể loại âm nhạc thịnh hành</b></p>
-    <img src="./screenshots/02-search-genres.png" width="240" style="border-radius: 16px;" alt="Khám phá mọi thể loại âm nhạc thịnh hành" />
-  </div>
-  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
-    <p><b>Bộ sưu tập âm nhạc nghe lại mọi lúc</b></p>
-    <img src="./screenshots/03-favorites.png" width="240" style="border-radius: 16px;" alt="Bộ sưu tập âm nhạc nghe lại mọi lúc" />
-  </div>
-  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
-    <p><b>Đắm chìm không gian âm nhạc chất lượng cao</b></p>
-    <img src="./screenshots/04-hifi-player.png" width="240" style="border-radius: 16px;" alt="Đắm chìm không gian âm nhạc chất lượng cao" />
-  </div>
-  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
-    <p><b>Hát theo lời nhạc chuẩn từng giai điệu</b></p>
-    <img src="./screenshots/05-lyrics.png" width="240" style="border-radius: 16px;" alt="Hát theo lời nhạc chuẩn từng giai điệu" />
-  </div>
-</div>
+| Âm nhạc đỉnh cao trong tầm tay bạn | Khám phá mọi thể loại âm nhạc thịnh hành | Bộ sưu tập âm nhạc nghe lại mọi lúc | Đắm chìm không gian âm nhạc chất lượng cao | Hát theo lời nhạc chuẩn từng giai điệu |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Âm nhạc đỉnh cao trong tầm tay bạn](./screenshots/01-home.png) | ![Khám phá mọi thể loại âm nhạc thịnh hành](./screenshots/02-search-genres.png) | ![Bộ sưu tập âm nhạc nghe lại mọi lúc](./screenshots/03-favorites.png) | ![Đắm chìm không gian âm nhạc chất lượng cao](./screenshots/04-hifi-player.png) | ![Hát theo lời nhạc chuẩn từng giai điệu](./screenshots/05-lyrics.png) |
 
 ---
 
