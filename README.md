@@ -12,26 +12,26 @@ PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất l�
 
 ## Giao diện Ứng dụng (UI Gallery)
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding-bottom: 16px; white-space: nowrap;">
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Màn hình Home</b></p>
-    <img src="https://images.unsplash.com/photo-1614680376593-902f749f7ffc?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Home" />
+<div style="display: flex; flex-direction: row; overflow-x: auto; gap: 16px; padding-bottom: 16px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;">
+  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
+    <p><b>Âm nhạc đỉnh cao trong tầm tay bạn</b></p>
+    <img src="./screenshots/01-home.png" width="240" style="border-radius: 16px;" alt="Âm nhạc đỉnh cao trong tầm tay bạn" />
   </div>
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Tìm kiếm & Thể loại</b></p>
-    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Search" />
+  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
+    <p><b>Khám phá mọi thể loại âm nhạc thịnh hành</b></p>
+    <img src="./screenshots/02-search-genres.png" width="240" style="border-radius: 16px;" alt="Khám phá mọi thể loại âm nhạc thịnh hành" />
   </div>
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Thư viện yêu thích</b></p>
-    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Library" />
+  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
+    <p><b>Bộ sưu tập âm nhạc nghe lại mọi lúc</b></p>
+    <img src="./screenshots/03-favorites.png" width="240" style="border-radius: 16px;" alt="Bộ sưu tập âm nhạc nghe lại mọi lúc" />
   </div>
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Trình phát nhạc Hi-Fi</b></p>
-    <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Player" />
+  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
+    <p><b>Đắm chìm không gian âm nhạc chất lượng cao</b></p>
+    <img src="./screenshots/04-hifi-player.png" width="240" style="border-radius: 16px;" alt="Đắm chìm không gian âm nhạc chất lượng cao" />
   </div>
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Lời bài hát thời gian thực</b></p>
-    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Lyrics" />
+  <div style="flex: 0 0 auto; scroll-snap-align: start; text-align: center;">
+    <p><b>Hát theo lời nhạc chuẩn từng giai điệu</b></p>
+    <img src="./screenshots/05-lyrics.png" width="240" style="border-radius: 16px;" alt="Hát theo lời nhạc chuẩn từng giai điệu" />
   </div>
 </div>
 
@@ -52,11 +52,4 @@ PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất l�
 ## Hướng dẫn bắt đầu
 1. Clone dự án về máy:
    ```bash
-   git clone https://github.com/ducnh20055/pulse-wave.git
-   ```
-2. Mở dự án trong Android Studio.
-3. Đồng bộ Gradle và chạy ứng dụng.
-4. Khởi chạy máy chủ backend trong thư mục `backend/`.
-
-## Giấy phép
-Phát hành dưới giấy phép MIT.
+   git clone [https://github.com/ducnh20055/pulse-wave.git](https://github.com/ducnh20055/pulse-wave.git)
