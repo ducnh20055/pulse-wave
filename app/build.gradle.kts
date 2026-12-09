@@ -39,6 +39,13 @@ android {
         compose = true
         buildConfig = true
     }
+    androidComponents {
+        onVariants(selector().all()) { variant ->
+            variant.outputs.forEach { output ->
+                output.outputFileName.set("PulseWave-v1-${variant.name}.apk")
+            }
+        }
+    }
 }
 
 dependencies {
