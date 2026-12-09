@@ -172,9 +172,15 @@ interface PulseWaveApiService {
 }
 
 object PulseWaveRetrofitClient {
-    // 10.0.2.2 trỏ về localhost:8000 trên máy tính khi chạy Android Emulator.
-    // Khi chạy trên điện thoại thật cùng Wi-Fi, đổi thành "http://<LAN_IP>:8000/"
-    const val BASE_URL = "http://10.0.2.2:8000/"
+    private val rawBaseUrl: String
+        get() = try {
+            com.example.pulsewave.BuildConfig.BACKEND_BASE_URL
+        } catch (_: Exception) {
+            "https://pulsewave-backend.onrender.com"
+        }
+
+    val BASE_URL: String
+        get() = if (rawBaseUrl.endsWith("/")) rawBaseUrl else "$rawBaseUrl/"
 
     private val loggingInterceptor: HttpLoggingInterceptor by lazy {
         HttpLoggingInterceptor().apply {
@@ -184,9 +190,9 @@ object PulseWaveRetrofitClient {
 
     private val okHttpClient: OkHttpClient by lazy {
         OkHttpClient.Builder()
-            .connectTimeout(5, TimeUnit.SECONDS)
-            .readTimeout(20, TimeUnit.SECONDS)
-            .writeTimeout(12, TimeUnit.SECONDS)
+            .connectTimeout(30, TimeUnit.SECONDS)
+            .readTimeout(35, TimeUnit.SECONDS)
+            .writeTimeout(30, TimeUnit.SECONDS)
             .followRedirects(true)
             .addInterceptor(loggingInterceptor)
             .build()
