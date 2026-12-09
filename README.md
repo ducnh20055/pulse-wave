@@ -1,4 +1,4 @@
-# PulseWave — Ứng dụng Nghe nhạc Trực tuyến trên Android
+# PulseWave — Ứng dụng nghe nhạc trên Android
 
 [![Platform](https://img.shields.io/badge/Platform-Android-10B981?style=flat-square&logo=android&logoColor=white)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.1.10-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org)
