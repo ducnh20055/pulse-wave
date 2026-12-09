@@ -13,11 +13,11 @@
 ## Giao diện ứng dụng
 
 <p align="center">
-<img width="1080" height="2400" alt="like" src="https://github.com/user-attachments/assets/012183da-675c-4e1a-a7e6-c505b58e75c5" />
-<img width="1080" height="2400" alt="video" src="https://github.com/user-attachments/assets/534651de-13b5-402b-83c5-dd7e37cd440e" />
-<img width="1080" height="2400" alt="search" src="https://github.com/user-attachments/assets/98c626cb-e248-4ec3-af50-94f28e165648" />
-<img width="1080" height="2400" alt="home" src="https://github.com/user-attachments/assets/1719203b-eade-434c-9ce7-590a02c4a9d7" />
-<img width="1080" height="2400" alt="lyric" src="https://github.com/user-attachments/assets/0102d01c-e9fe-498f-8454-71c7c65d916f" />
+<img width="18%" alt="like" src="https://github.com/user-attachments/assets/012183da-675c-4e1a-a7e6-c505b58e75c5" />
+<img width="18%" alt="video" src="https://github.com/user-attachments/assets/534651de-13b5-402b-83c5-dd7e37cd440e" />
+<img width="18%" alt="search" src="https://github.com/user-attachments/assets/98c626cb-e248-4ec3-af50-94f28e165648" />
+<img width="18%" alt="home" src="https://github.com/user-attachments/assets/1719203b-eade-434c-9ce7-590a02c4a9d7" />
+<img width="18%" alt="lyric" src="https://github.com/user-attachments/assets/0102d01c-e9fe-498f-8454-71c7c65d916f" />
 </p>
 
 ---
