@@ -10,7 +10,7 @@ PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất l�
 
 ---
 
-## Giao diện Ứng dụng (UI Gallery)
+## Giao Diện Ứng Dụng 
 
 <div style="display: flex; overflow-x: auto; gap: 16px; padding-bottom: 16px; white-space: nowrap;">
   <div style="display: inline-block; text-align: center;">
