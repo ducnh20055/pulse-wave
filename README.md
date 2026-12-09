@@ -8,35 +8,6 @@
 ## Tổng quan
 PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất lượng cao trên Android được xây dựng theo kiến trúc hiện đại. Ứng dụng kết hợp giao diện Jetpack Compose theo phong cách Dark Glass-Morphism, bộ giải mã âm thanh Media3 ExoPlayer, hệ thống đồng bộ lời bài hát thời gian thực và Backend Python FastAPI.
 
----
-
-## Giao Diện Ứng Dụng 
-
-<div style="display: flex; overflow-x: auto; gap: 16px; padding-bottom: 16px; white-space: nowrap;">
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Màn hình Home</b></p>
-    <img src="https://images.unsplash.com/photo-1614680376593-902f749f7ffc?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Home" />
-  </div>
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Tìm kiếm & Thể loại</b></p>
-    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Search" />
-  </div>
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Thư viện yêu thích</b></p>
-    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Library" />
-  </div>
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Trình phát nhạc Hi-Fi</b></p>
-    <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Player" />
-  </div>
-  <div style="display: inline-block; text-align: center;">
-    <p><b>Lời bài hát thời gian thực</b></p>
-    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop&q=60" width="240" style="border-radius: 16px;" alt="Lyrics" />
-  </div>
-</div>
-
----
-
 ## Các tính năng chính
 - Trình phát nhạc chất lượng cao: Sử dụng Media3 ExoPlayer với bộ đệm tối ưu và xuất âm thanh float output không rè.
 - Đồng bộ lời bài hát: Hỗ trợ LRC thời gian thực với cơ chế kiểm tra chênh lệch thời lượng tự động và điều chỉnh độ trễ.
@@ -56,7 +27,7 @@ PulseWave là ứng dụng nghe nhạc trực tuyến và phát nhạc chất l�
    ```
 2. Mở dự án trong Android Studio.
 3. Đồng bộ Gradle và chạy ứng dụng.
-4. Khởi chạy máy chủ backend trong thư mục `backend/`.
+4. Khởi chạy máy chủ backend trong thư mục `backend/` (hoặc deploy lên Render/Railway).
 
 ## Giấy phép
 Phát hành dưới giấy phép MIT.
