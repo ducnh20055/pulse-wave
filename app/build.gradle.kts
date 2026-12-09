@@ -19,7 +19,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"712291593715-g5qntjp5u3eauhjnfbs17sek5d1mnuo0.apps.googleusercontent.com\"")
-        buildConfigField("String", "BACKEND_BASE_URL", "\"http://10.0.2.2:8000\"")
+        buildConfigField("String", "BACKEND_BASE_URL", "\"https://pulsewave-backend.onrender.com\"")
     }
 
     buildTypes {
